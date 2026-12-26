@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Into the Abyss | Deep Sea Exploration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nav.css">
+    <script src="nav.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar site-nav">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Into The Abyss Logo" class="logo-img">
+            <span>INTO THE ABYSS</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="species.html">Species</a>
+            <a href="#ocean-zones">Ocean Zone</a>
+            <a href="about-us.html">About Us</a>
+        </nav>
+        <form class="search-box" id="searchForm" action="species.html" onsubmit="">
+            <input type="search" id="searchInput" name="q" placeholder="Search" aria-label="Search">
+        </form>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero">
+
+            <!-- Background Ocean Video -->
+            <video class="hero-video" autoplay muted loop playsinline preload="auto">
+                <source src="videos/homepage_flash.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">DISCOVER THE UNKNOWN</p>
+                <h1>INTO THE ABYSS</h1>
+                <p class="subtitle">A JOURNEY BENEATH THE WAVES</p>
+
+                <p class="hero-text">
+                    Explore the mysterious underwater world and discover
+                    the fascinating marine life hidden beneath the ocean.
+                </p>
+
+                <a href="#ocean-zones" class="explore-btn">
+                    Start Exploring <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>THE OCEAN IS FULL OF SECRETS</span>
+                <span>01 / 04</span>
+            </div>
+        </section>
+
+        <!-- Ocean Zones Section -->
+        <section class="zones-section" id="ocean-zones">
+
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE THE DEPTHS</p>
+                <h2>Discover Ocean Zones</h2>
+                <p>
+                    Journey through the different layers of the ocean,
+                    each with its own unique environment and marine life.
+                </p>
+            </div>
+
+            <div class="zone-container">
+
+                <!-- Sunlight Zone -->
+                <article class="zone-card" data-search="sunlight zone">
+                    <img src="images/sunlight-zone.jpeg"
+                         alt="Sunlight Zone underwater scene">
+
+                    <div class="zone-info">
+                        <span class="zone-number">01</span>
+                        <h3>Sunlight Zone</h3>
+                        <p>
+                            The bright upper layer where sunlight reaches
+                            and marine life is abundant.
+                        </p>
+                        <a href="sunlight-zone.html">Explore Zone →</a>
+                    </div>
+                </article>
+
+                <!-- Twilight Zone -->
+                <article class="zone-card" data-search="twilight zone">
+                    <img src="images/twilight-zone.jpeg"
+                         alt="Twilight Zone underwater scene">
+
+                    <div class="zone-info">
+                        <span class="zone-number">02</span>
+                        <h3>Twilight Zone</h3>
+                        <p>
+                            A dim region where sunlight fades and unusual
+                            creatures begin to appear.
+                        </p>
+                        <a href="twilight-zone.html">Explore Zone →</a>
+                    </div>
+                </article>
+
+                <!-- Midnight Zone -->
+                <article class="zone-card" data-search="midnight zone">
+                    <img src="images/midnight-zone.jpeg"
+                         alt="Midnight Zone underwater scene">
+
+                    <div class="zone-info">
+                        <span class="zone-number">03</span>
+                        <h3>Midnight Zone</h3>
+                        <p>
+                            A dark ocean layer where sunlight cannot reach
+                            and special adaptations are essential.
+                        </p>
+                        <a href="midnight-zone.html">Explore Zone →</a>
+                    </div>
+                </article>
+
+                <!-- Abyssal Zone -->
+                <article class="zone-card" data-search="abyssal zone">
+                    <img src="images/abyssal-zone.jpeg"
+                         alt="Deep ocean trench">
+
+                    <div class="zone-info">
+                        <span class="zone-number">04</span>
+                        <h3>Abyssal Zone</h3>
+                        <p>
+                            The deepest ocean environment, known for
+                            extreme conditions and mysterious life.
+                        </p>
+                        <a href="abyssal-zone.html">Explore Zone →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-results" id="noResults">
+                No ocean zones found. Please try another search.
+            </p>
+        </section>
+
+        <!-- Ocean Zones Comparison Table -->
+        <section class="ocean-comparison">
+
+            <div class="comparison-content">
+
+                <h2>Ocean Zones Comparison</h2>
+
+                <div class="table-container">
+                    <table class="ocean-table">
+
+                        <thead>
+                            <tr>
+                                <th>Zone Name</th>
+                                <th>Depth Range</th>
+                                <th>Light Level</th>
+                                <th>Habitat & Common Species</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Sunlight Zone</td>
+                                <td>0 – 200 m</td>
+                                <td>Bright sunlight</td>
+                                <td>Reefs & open water (Clownfish, Turtle)</td>
+                            </tr>
+
+                            <tr>
+                                <td>Twilight Zone</td>
+                                <td>200 – 1,000 m</td>
+                                <td>Faint sunlight</td>
+                                <td>Open water (Jellyfish, Giant Squid)</td>
+                            </tr>
+
+                            <tr>
+                                <td>Midnight Zone</td>
+                                <td>1,000 – 4,000 m</td>
+                                <td>No sunlight</td>
+                                <td>Deep open water (Anglerfish, Lanternfish)</td>
+                            </tr>
+
+                            <tr>
+                                <td>Abyssal Zone</td>
+                                <td>4,000 – 6,000 m</td>
+                                <td>Complete darkness</td>
+                                <td>Abyssal plains & vents (Tripod Fish, Dumbo Octopus)</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Discover More Section -->
+        <section class="discover-section">
+            <div class="discover-content">
+
+                <p class="eyebrow">GO FURTHER</p>
+                <h2>Discover More Beneath the Surface</h2>
+
+                <p>
+                    There is always something new to discover in the ocean.
+                    Learn about marine species and the importance of
+                    protecting our underwater world.
+                </p>
+
+                <div class="discover-container">
+
+                    <!-- Marine Species -->
+                    <article class="discover-card">
+                        <h3>Marine Species</h3>
+                        <p>
+                            Meet fascinating creatures living in different
+                            parts of the ocean.
+                        </p>
+                        <a href="species.html">Discover Species →</a>
+                    </article>
+
+                    <!-- Ocean Zones -->
+                    <article class="discover-card">
+                        <h3>Ocean Zones</h3>
+                        <p>
+                            Explore the four ocean zones and discover
+                            their depths, characteristics and marine life.
+                        </p>
+                        <a href="ocean-zones.html">Explore Ocean Zones →</a>
+                    </article>
+
+                    <!-- About Us -->
+                    <article class="discover-card">
+                        <h3>About Us</h3>
+                        <p>
+                            Find out more about Into the Abyss and
+                            our exploration journey.
+                        </p>
+                        <a href="about-us.html">About Us →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <strong>INTO THE ABYSS</strong>
+        <span>Explore. Learn. Protect.</span>
+        <small>Ocean Explorer&nbsp; / &nbsp;2026</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+    <script>
+      // Retry muted background video playback when the browser is ready.
+      document.addEventListener("DOMContentLoaded", () => {
+        const heroVideo = document.querySelector(".hero-video");
+        if (heroVideo) {
+          heroVideo.muted = true;
+          heroVideo.play().catch(() => {
+            // Some browsers block autoplay; the page remains usable without it.
+          });
+        }
+      });
+    </script>
+</body>
+</html>

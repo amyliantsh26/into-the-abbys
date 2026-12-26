@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Zones | Into the Abyss</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nav.css">
+    <script src="nav.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar site-nav">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Into The Abyss Logo" class="logo-img">
+            <span>INTO THE ABYSS</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="species.html">Species</a>
+            <a href="index.html#ocean-zones" class="active">Ocean Zone</a>
+            <a href="about-us.html">About Us</a>
+        </nav>
+        <form class="search-box" id="searchForm" action="species.html" onsubmit="">
+            <input type="search" id="searchInput" name="q" placeholder="Search" aria-label="Search">
+        </form>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <main class="page">
+
+        <!-- Page Introduction -->
+        <section class="ocean-intro">
+            <p class="eyebrow">EXPLORE THE DEEP</p>
+            <h1>Discover the Ocean Zones</h1>
+            <p>
+                The ocean is divided into different zones based on the amount
+                of sunlight that reaches the water. Each zone has unique
+                conditions, depths and marine life. Explore all four ocean
+                zones and discover the mysteries beneath the surface.
+            </p>
+        </section>
+
+        <!-- Four Ocean Zones -->
+        <section class="ocean-zones-overview">
+            <div class="ocean-zone-grid">
+
+                <!-- Sunlight Zone -->
+                <article class="ocean-zone-card" data-search="sunlight zone">
+                    <div class="ocean-zone-image">
+                        <img src="images/sunlight-zone.jpeg" alt="Sunlight Zone">
+                    </div>
+
+                    <div class="ocean-zone-content">
+                        <p class="eyebrow">ZONE 01 · 0–200 METRES</p>
+                        <h2>Sunlight Zone</h2>
+
+                        <p>
+                            The uppermost layer of the ocean receives plenty
+                            of sunlight. It is the warmest ocean zone and
+                            supports most marine life.
+                        </p>
+
+                        <h3>Characteristics</h3>
+                        <ul>
+                            <li>Receives abundant sunlight.</li>
+                            <li>Warm water temperature.</li>
+                            <li>Supports photosynthesis.</li>
+                        </ul>
+
+                        <p class="zone-life">
+                            <strong>Marine Life:</strong> Sea turtles,
+                            dolphins and colourful fish.
+                        </p>
+
+                        <a href="sunlight-zone.html" class="explore-btn">
+                            Explore More →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Twilight Zone -->
+                <article class="ocean-zone-card" data-search="twilight zone">
+                    <div class="ocean-zone-image">
+                        <img src="images/twilight-zone.jpeg" alt="Twilight Zone">
+                    </div>
+
+                    <div class="ocean-zone-content">
+                        <p class="eyebrow">ZONE 02 · 200–1,000 METRES</p>
+                        <h2>Twilight Zone</h2>
+
+                        <p>
+                            The Twilight Zone receives only a small amount
+                            of sunlight. It is darker and colder than the
+                            Sunlight Zone.
+                        </p>
+
+                        <h3>Characteristics</h3>
+                        <ul>
+                            <li>Very little sunlight reaches this zone.</li>
+                            <li>Cold water temperature.</li>
+                            <li>Photosynthesis cannot occur.</li>
+                        </ul>
+
+                        <p class="zone-life">
+                            <strong>Marine Life:</strong> Lanternfish,
+                            hatchetfish and swordfish.
+                        </p>
+
+                        <a href="twilight-zone.html" class="explore-btn">
+                            Explore More →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Midnight Zone -->
+                <article class="ocean-zone-card" data-search="midnight zone">
+                    <div class="ocean-zone-image">
+                        <img src="images/midnight-zone.jpeg" alt="Midnight Zone">
+                    </div>
+
+                    <div class="ocean-zone-content">
+                        <p class="eyebrow">ZONE 03 · 1,000–4,000 METRES</p>
+                        <h2>Midnight Zone</h2>
+
+                        <p>
+                            The Midnight Zone is completely dark because
+                            sunlight cannot reach this deep part of the
+                            ocean. It has extremely cold conditions.
+                        </p>
+
+                        <h3>Characteristics</h3>
+                        <ul>
+                            <li>No sunlight reaches this zone.</li>
+                            <li>Very cold temperatures.</li>
+                            <li>High water pressure.</li>
+                        </ul>
+
+                        <p class="zone-life">
+                            <strong>Marine Life:</strong> Anglerfish,
+                            giant squid and gulper eels.
+                        </p>
+
+                        <a href="midnight-zone.html" class="explore-btn">
+                            Explore More →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Abyssal Zone -->
+                <article class="ocean-zone-card" data-search="abyssal zone">
+                    <div class="ocean-zone-image">
+                        <img src="images/abyssal-zone.jpeg" alt="Abyssal Zone">
+                    </div>
+
+                    <div class="ocean-zone-content">
+                        <p class="eyebrow">ZONE 04 · 4,000–6,000 METRES</p>
+                        <h2>Abyssal Zone</h2>
+
+                        <p>
+                            The Abyssal Zone is one of the deepest parts
+                            of the ocean. It is extremely dark, cold and
+                            has enormous water pressure.
+                        </p>
+
+                        <h3>Characteristics</h3>
+                        <ul>
+                            <li>Complete darkness.</li>
+                            <li>Near-freezing temperatures.</li>
+                            <li>Extremely high water pressure.</li>
+                        </ul>
+
+                        <p class="zone-life">
+                            <strong>Marine Life:</strong> Sea cucumbers,
+                            abyssal fish and brittle stars.
+                        </p>
+
+                        <a href="abyssal-zone.html" class="explore-btn">
+                            Explore More →
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Ocean Zones Comparison Table -->
+        <section class="ocean-comparison">
+
+            <div class="comparison-content">
+
+                <p class="eyebrow">COMPARE THE ZONES</p>
+                <h2>Ocean Zones Comparison</h2>
+
+                <div class="table-container">
+                    <table class="ocean-table">
+
+                        <thead>
+                            <tr>
+                                <th>Zone Name</th>
+                                <th>Depth Range</th>
+                                <th>Light Level</th>
+                                <th>Characteristics</th>
+                                <th>Marine Life</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Sunlight Zone</td>
+                                <td>0–200 metres</td>
+                                <td>Abundant sunlight</td>
+                                <td>Warm water, photosynthesis occurs</td>
+                                <td>Sea turtles, dolphins, colourful fish</td>
+                            </tr>
+
+                            <tr>
+                                <td>Twilight Zone</td>
+                                <td>200–1,000 metres</td>
+                                <td>Very little sunlight</td>
+                                <td>Cold water, no photosynthesis</td>
+                                <td>Lanternfish, hatchetfish, swordfish</td>
+                            </tr>
+
+                            <tr>
+                                <td>Midnight Zone</td>
+                                <td>1,000–4,000 metres</td>
+                                <td>No sunlight</td>
+                                <td>Very cold, high water pressure</td>
+                                <td>Anglerfish, giant squid, gulper eels</td>
+                            </tr>
+
+                            <tr>
+                                <td>Abyssal Zone</td>
+                                <td>4,000–6,000 metres</td>
+                                <td>Complete darkness</td>
+                                <td>Near-freezing, extremely high pressure</td>
+                                <td>Sea cucumbers, abyssal fish, brittle stars</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Discovery Section -->
+        <section class="ocean-discovery">
+            <p class="eyebrow">THE OCEAN IS FULL OF MYSTERIES</p>
+            <h2>Ready to Explore the Deep?</h2>
+            <p>
+                Discover the incredible creatures and hidden environments
+                that exist beneath the ocean surface.
+            </p>
+            <a href="species.html" class="explore-btn">
+                Discover Marine Species →
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <strong>INTO THE ABYSS</strong>
+        <span>Explore. Learn. Protect.</span>
+        <small>Ocean Explorer&nbsp; / &nbsp;2026</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

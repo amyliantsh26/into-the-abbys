@@ -1,0 +1,360 @@
+/* Load Inter and Manrope fonts from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@600;700&display=swap");
+
+/* Theme colour variables */
+:root {
+  --bg: #061b27;
+  --card: #0c2836;
+  --line: #173441;
+  --text: #f2f7f7;
+  --muted: #8199a3;
+  --mint: #86e5d0;
+}
+
+/* Global reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base page styling */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter,Arial,sans-serif;
+  font-size: 14px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+.logo {
+  font-family: Manrope,Arial,sans-serif;
+}
+
+/* Centered page container */
+.wrap {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 64px;
+}
+
+/* Header and navigation bar */
+header {
+  border-bottom: 1px solid var(--line);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 96px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.logo small {
+  display: block;
+  font-size: 12px;
+  color: var(--mint);
+  margin-bottom: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 56px;
+}
+
+nav a {
+  color: var(--muted);
+  padding: 12px 0;
+  border-bottom: 2px solid transparent;
+  transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--mint);
+  border-color: var(--mint);
+}
+
+/* Species search input */
+#search {
+  width: 212px;
+  background: var(--card);
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 16px;
+  color: var(--text);
+}
+
+/* Page title header and depth badge */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.crumb {
+  color: var(--mint);
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1.1;
+}
+
+.sub {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.depth {
+  background: var(--card);
+  border-radius: 8px;
+  padding: 14px 16px;
+  min-width: 230px;
+}
+
+.depth b {
+  display: block;
+  color: var(--mint);
+  font-size: 17px;
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+.depth span,
+dt {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+/* Two-column zone introduction and key facts */
+.intro {
+  display: grid;
+  grid-template-columns: 530px 1fr;
+  gap: 54px;
+  margin-top: 32px;
+}
+
+.intro img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+h2 {
+  font-size: 25px;
+}
+
+.intro h2 {
+  margin: 20px 0 28px;
+}
+
+.intro p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  border-top: 1px solid var(--line);
+  margin-top: 56px;
+  padding-top: 24px;
+  gap: 16px;
+}
+
+dd {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+/* Common species card grid */
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 54px 0 20px;
+}
+
+.title span {
+  font-size: 10px;
+  color: var(--mint);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform .3s,box-shadow .3s;
+}
+
+.card:hover,
+.card:focus {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px #000a;
+}
+
+.card img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  display: block;
+}
+
+.card div {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px;
+}
+
+.card div::after {
+  content: "↗";
+  color: var(--mint);
+}
+
+.card[hidden] {
+  display: none;
+}
+
+#empty {
+  color: var(--muted);
+  margin-top: 16px;
+}
+
+/* Bottom zone pagination and step dots */
+.pager {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  margin-top: 36px;
+  padding: 22px 0;
+  color: var(--muted);
+}
+
+.pager>a:last-child {
+  justify-self: end;
+  color: var(--mint);
+}
+
+.dots {
+  display: flex;
+  gap: 16px;
+}
+
+.dots a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--card);
+  display: grid;
+  place-items: center;
+}
+
+.dots a.active {
+  background: var(--mint);
+  color: var(--bg);
+}
+
+/* Footer layout */
+footer .wrap {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  padding-top: 36px;
+  padding-bottom: 36px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer b {
+  color: var(--text);
+}
+
+footer span:nth-child(2) {
+  text-align: center;
+}
+
+footer span:last-child {
+  text-align: right;
+}
+
+/* Responsive layout for tablets and phones */
+@media(max-width:900px) {
+  .wrap {
+    padding: 0 20px;
+  }
+  .bar {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  nav {
+    gap: 20px;
+    order: 3;
+    width: 100%;
+  }
+  #search {
+    width: 160px;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  .depth {
+    display: none;
+  }
+  .intro,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .card img {
+    height: 200px;
+  }
+  .dots {
+    gap: 6px;
+  }
+}
+
+/* Embedded video frame inside the intro section */
+.intro video,
+.intro iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* Logo image and title alignment */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo img {
+  width: 96px;
+  height: auto;
+}
+

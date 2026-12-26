@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- webpage title -->
+  <title>Midnight Zone | Into the Abyss</title>
+
+  <link rel="stylesheet" href="midnight.css">
+  <script src="midnight.js" defer></script>
+
+  <link rel="stylesheet" href="nav.css">
+  <script src="nav.js" defer></script>
+</head>
+
+<body>
+
+  <header class="navbar site-nav">
+
+    <!-- Website logo and name -->
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="Into The Abyss Logo"
+           class="logo-img" width="44" height="44">
+      <span>INTO THE ABYSS</span>
+    </a>
+
+    <!-- Navigation links to other website pages -->
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="species.html">Species</a>
+      <a href="index.html#ocean-zones" class="active">Ocean Zone</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+
+    <!-- Search form for searching marine species -->
+    <form class="search-box" id="searchForm"
+          action="species.html" onsubmit="">
+      <input type="search" id="searchInput" name="q"
+             placeholder="Search" aria-label="Search">
+    </form>
+
+    <!-- Button for mobile navigation menu -->
+    <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main class="container">
+
+    <!-- Breadcrumb showing the current ocean zone -->
+    <div class="breadcrumb">OCEAN ZONES&nbsp; / &nbsp;03 OF 04</div>
+
+    <!-- Page heading and ocean depth information -->
+    <section class="page-heading">
+      <div>
+        <h1>Midnight Zone</h1>
+        <p class="subtitle">Darkness below</p>
+      </div>
+
+      <!-- Display the depth range of Midnight Zone -->
+      <div class="depth-badge">
+        <span>DEPTH</span>
+        <strong>1,000–4,000 m</strong>
+      </div>
+    </section>
+
+    <!-- Introduction section -->
+    <section class="zone-intro">
+
+      <!-- Display the main image  -->
+      <div class="hero-image">
+        <img src="images/midnight/midnight-zone.jpeg"
+             alt="Deep ocean exploration vehicle in the dark Midnight Zone">
+      </div>
+
+      <!-- Description and interesting facts about the zone -->
+      <div class="intro-content">
+        <h2>No sunlight. Extraordinary life.</h2>
+
+        <p>
+          Beyond the reach of sunlight, the ocean is cold and dark. Animals have
+          remarkable adaptations, from light-producing organs to large mouths
+          that help make the most of scarce food.
+        </p>
+
+        <!-- Display important facts about Midnight Zone -->
+        <div class="facts">
+
+          <!-- Depth information -->
+          <div>
+            <span>DEPTH</span>
+            <strong>1,000–4,000 m</strong>
+          </div>
+
+          <!-- Light condition -->
+          <div>
+            <span>LIGHT</span>
+            <strong>No sunlight</strong>
+          </div>
+
+          <!-- Habitat information -->
+          <div>
+            <span>HABITAT</span>
+            <strong>Deep open water</strong>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section displaying marine species found in Midnight Zone -->
+    <section class="species-section">
+
+      <!-- Section title and description -->
+      <div class="section-heading">
+        <h2>Common Species</h2>
+        <span>LIFE AT THIS DEPTH</span>
+      </div>
+
+      <!-- Grid layout for displaying species cards -->
+      <div class="species-grid">
+
+        <!-- Anglerfish card linking to the species page -->
+        <a class="species-card" href="species.html?q=anglerfish">
+          <img src="images/midnight/anglerfish.jpeg"
+               alt="Anglerfish in deep ocean">
+          <div class="card-caption">
+            <strong>Anglerfish</strong>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <!-- Squid card linking to the species page -->
+        <a class="species-card" href="species.html?q=squid">
+          <img src="images/midnight/squid.jpeg"
+               alt="Deep-sea squid">
+          <div class="card-caption">
+            <strong>Squid</strong>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <!-- Lanternfish card linking to the species page -->
+        <a class="species-card" href="species.html?q=lanternfish">
+          <img src="images/midnight/lanternfish.jpeg"
+               alt="Lanternfish with glowing photophores">
+          <div class="card-caption">
+            <strong>Lanternfish</strong>
+            <span>↗</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Navigation between the four ocean zone pages -->
+    <nav class="zone-pagination" aria-label="Ocean zone navigation">
+
+      <!-- Link to the previous zone -->
+      <a href="twilight-zone.html">← Twilight Zone</a>
+
+      <!-- Page numbers for navigating between ocean zones -->
+      <div class="page-numbers">
+        <a href="sunlight-zone.html">1</a>
+        <a href="twilight-zone.html">2</a>
+
+        <!-- Highlight the current page -->
+        <a class="current" href="midnight-zone.html"
+           aria-current="page">3</a>
+
+        <a href="abyssal-zone.html">4</a>
+      </div>
+
+      <!-- Link to the next zone -->
+      <a href="abyssal-zone.html">Abyssal Zone →</a>
+
+    </nav>
+  </main>
+  <footer class="footer">
+    <strong>INTO THE ABYSS</strong>
+    <span>Explore. Learn. Protect.</span>
+    <small>Ocean Explorer&nbsp; / &nbsp;2026</small>
+  </footer>
+
+</body>
+</html>
+

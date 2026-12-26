@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and stylesheet link -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sunlight Zone: depth, light, habitat and common species.">
+  <meta name="keywords" content="deep sea, Sunlight Zone, marine life, ocean zones">
+  <meta name="author" content="Group 6 CSF3133">
+  <title>Sunlight Zone | Into the Abyss</title>
+  <link rel="stylesheet" href="sunlight.css">
+    <link rel="stylesheet" href="nav.css">
+    <script src="nav.js" defer></script>
+</head>
+<body>
+  <!-- Site header with logo, navigation links, and search input -->
+  <header class="navbar site-nav">
+        <a class="logo" href="index.html">
+            <img src="images/logo.png" alt="Into The Abyss Logo" class="logo-img" width="44" height="44">
+            <span>INTO THE ABYSS</span>
+        </a>
+        <!-- Primary navigation menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="species.html">Species</a>
+            <a href="index.html#ocean-zones" class="active">Ocean Zone</a>
+            <a href="about-us.html">About Us</a>
+        </nav>
+        <form class="search-box" id="searchForm" action="species.html" onsubmit="return false">
+          <!-- Live species search input -->
+            <input type="search" id="search" name="q" placeholder="Search" aria-label="Search">
+        </form>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">☰</button>
+    </header>
+  <!-- Main page content -->
+  <main class="wrap">
+    <!-- Page heading, breadcrumb, and depth summary badge -->
+    <div class="top">
+      <div>
+        <p class="crumb">OCEAN ZONES / 01 OF 04</p>
+        <h1>Sunlight Zone</h1>
+        <p class="sub">The brightest zone of the ocean</p>
+      </div>
+      <div class="depth"><span>DEPTH</span><b>0–200 m</b></div>
+    </div>
+
+    <!-- Two-column zone overview and environmental facts -->
+    <section class="intro">
+      <img src="images/sunlight/sunlight-hero.jpeg" alt="Sunlight Zone underwater">
+      <div>
+        <h2>Life begins in the light.</h2>
+        <p>Sunlight reaches the upper ocean, supporting photosynthesis and a rich variety of marine life. From coral reefs to open water, this is the ocean’s most familiar layer.</p>
+        <!-- Key zone metrics -->
+        <dl>
+          <div><dt>DEPTH</dt><dd>0–200 m</dd></div>
+          <div><dt>LIGHT</dt><dd>Bright sunlight</dd></div>
+          <div><dt>HABITAT</dt><dd>Reefs &amp; open water</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Common species section header -->
+    <div class="title"><h2>Common Species</h2><span>LIFE AT THIS DEPTH</span></div>
+    <!-- Three-column clickable species cards (triggers pop-up modal via JS) -->
+    <section class="cards">
+      <a class="card" href="species.html"><img src="images/sunlight/fish.jpeg" alt="Fish"><div>Fish</div></a>
+      <a class="card" href="species.html"><img src="images/sunlight/coral.jpeg" alt="Coral"><div>Coral</div></a>
+      <a class="card" href="species.html"><img src="images/sunlight/turtle.jpeg" alt="Turtle"><div>Turtle</div></a>
+    </section>
+    <!-- Empty-state message shown by JS when search has no match -->
+    <p id="empty" hidden>No species found. Try another name.</p>
+    
+    <!-- Bottom zone pagination and step indicators -->
+    <div class="pager">
+      <a href="index.html#ocean-zones">← All ocean zones</a>
+      <div class="dots">
+        <a href="sunlight-zone.html" class="active" aria-current="page">1</a>
+        <a href="twilight-zone.html">2</a>
+        <a href="midnight-zone.html">3</a>
+        <a href="abyssal-zone.html">4</a>
+      </div>
+    <a href="twilight-zone.html">Twilight Zone →</a>
+    </div>
+  </main>
+  
+  <!-- Site footer -->
+  <footer>
+    <div class="wrap"><span><b>INTO THE ABYSS</b></span><span>Explore. Learn. Protect.</span><span>Ocean Explorer / 2026</span></div>
+  </footer>
+  <!-- External JavaScript for search filtering and species modal -->
+  <script src="sunlight.js"></script>
+</body>
+</html>

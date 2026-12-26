@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marine Species | Into the Abyss</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="species.css">
+    <link rel="stylesheet" href="nav.css">
+    <script src="nav.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar site-nav">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Into The Abyss Logo" class="logo-img">
+            <span>INTO THE ABYSS</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="species.html" class="active">Species</a>
+            <a href="index.html#ocean-zones">Ocean Zone</a>
+            <a href="about-us.html">About Us</a>
+        </nav>
+        <form class="search-box" id="searchForm" action="species.html" onsubmit="">
+            <input type="search" id="searchInput" name="q" placeholder="Search" aria-label="Search">
+        </form>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <main class="page">
+
+        <!-- Page Introduction -->
+        <section class="intro">
+            <p class="eyebrow">LIFE BENEATH THE WAVES</p>
+            <h1>Marine Species</h1>
+            <p>
+                Discover the incredible creatures that inhabit our oceans.
+                From colourful reef fish to mysterious deep-sea animals,
+                every species has a unique role in the marine ecosystem.
+            </p>
+        </section>
+
+        <!-- Species Catalogue -->
+        <section class="catalog">
+
+            <div class="catalog-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE THE COLLECTION</p>
+                    <h2>Discover Marine Life</h2>
+                </div>
+
+                <p class="species-count" id="speciesCount">6 species</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="filters">
+                <button class="filter active" data-filter="All">All</button>
+                <button class="filter" data-filter="Fish">Fish</button>
+                <button class="filter" data-filter="Mammals">Mammals</button>
+                <button class="filter" data-filter="Reptiles">Reptiles</button>
+                <button class="filter" data-filter="Others">Others</button>
+            </div>
+
+            <!-- Species Cards -->
+            <div class="species-grid" id="speciesGrid">
+
+                <!-- Clownfish -->
+                <article class="species-card"
+                         data-category="Fish"
+                         data-name="Clownfish"
+                         tabindex="0"
+                         role="button"
+                         aria-label="View Clownfish information">
+
+                    <img src="images/clownfish.jpeg" alt="Clownfish">
+
+                    <div class="card-content">
+                        <span class="category-label">FISH</span>
+                        <h3>Clownfish</h3>
+                        <p class="habitat">Sunlight Zone</p>
+                        <p>
+                            A colourful reef fish commonly found living
+                            among sea anemones.
+                        </p>
+                        <span class="explore">View Details →</span>
+                    </div>
+                </article>
+
+                <!-- Humpback Whale -->
+                <article class="species-card"
+                         data-category="Mammals"
+                         data-name="Humpback Whale"
+                         tabindex="0"
+                         role="button"
+                         aria-label="View Humpback Whale information">
+
+                    <img src="images/humpback-whale.jpeg"
+                         alt="Humpback whale">
+
+                    <div class="card-content">
+                        <span class="category-label">MAMMAL</span>
+                        <h3>Humpback Whale</h3>
+                        <p class="habitat">Sunlight Zone</p>
+                        <p>
+                            A large marine mammal known for its songs
+                            and impressive migration.
+                        </p>
+                        <span class="explore">View Details →</span>
+                    </div>
+                </article>
+
+                <!-- Green Sea Turtle -->
+                <article class="species-card"
+                         data-category="Reptiles"
+                         data-name="Green Sea Turtle"
+                         tabindex="0"
+                         role="button"
+                         aria-label="View Green Sea Turtle information">
+
+                    <img src="images/green-sea-turtle.jpeg"
+                         alt="Green sea turtle">
+
+                    <div class="card-content">
+                        <span class="category-label">REPTILE</span>
+                        <h3>Green Sea Turtle</h3>
+                        <p class="habitat">Sunlight Zone</p>
+                        <p>
+                            A marine reptile that spends most of its life
+                            in the ocean.
+                        </p>
+                        <span class="explore">View Details →</span>
+                    </div>
+                </article>
+
+                <!-- Jellyfish -->
+                <article class="species-card"
+                         data-category="Others"
+                         data-name="Jellyfish"
+                         tabindex="0"
+                         role="button"
+                         aria-label="View Jellyfish information">
+
+                    <img src="images/jellyfish.jpeg" alt="Jellyfish">
+
+                    <div class="card-content">
+                        <span class="category-label">OTHER</span>
+                        <h3>Jellyfish</h3>
+                        <p class="habitat">Twilight Zone</p>
+                        <p>
+                            A soft-bodied marine animal that moves
+                            through the water using gentle pulses.
+                        </p>
+                        <span class="explore">View Details →</span>
+                    </div>
+                </article>
+
+                <!-- Giant Squid -->
+                <article class="species-card"
+                         data-category="Others"
+                         data-name="Giant Squid"
+                         tabindex="0"
+                         role="button"
+                         aria-label="View Giant Squid information">
+
+                    <img src="images/giant-squid.jpeg"
+                         alt="Giant squid">
+
+                    <div class="card-content">
+                        <span class="category-label">OTHER</span>
+                        <h3>Giant Squid</h3>
+                        <p class="habitat">Twilight & Midnight Zone</p>
+                        <p>
+                            A mysterious deep-sea animal with long
+                            tentacles and large eyes.
+                        </p>
+                        <span class="explore">View Details →</span>
+                    </div>
+                </article>
+
+                <!-- Anglerfish -->
+                <article class="species-card"
+                         data-category="Fish"
+                         data-name="Anglerfish"
+                         tabindex="0"
+                         role="button"
+                         aria-label="View Anglerfish information">
+
+                    <img src="images/anglerfish.jpeg"
+                         alt="Anglerfish">
+
+                    <div class="card-content">
+                        <span class="category-label">FISH</span>
+                        <h3>Anglerfish</h3>
+                        <p class="habitat">Midnight Zone</p>
+                        <p>
+                            A deep-sea fish recognised by the glowing
+                            lure above its head.
+                        </p>
+                        <span class="explore">View Details →</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                No species found. Try another search or category.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Species Information Pop-up -->
+    <div class="species-modal"
+         id="speciesModal"
+         aria-hidden="true">
+
+        <div class="modal-content"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="modalTitle">
+
+            <button class="close-modal"
+                    id="closeModal"
+                    aria-label="Close pop-up">
+                ×
+            </button>
+
+            <div class="modal-body">
+
+                <!-- Video -->
+                <div class="modal-video">
+                    <video id="speciesVideo" controls playsinline muted preload="metadata">
+                        <source id="videoSource" src="" type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+                </div>
+
+                <!-- Information -->
+                <div class="modal-information">
+
+                    <span class="category-label" id="modalCategory">
+                        FISH
+                    </span>
+
+                    <h2 id="modalTitle">Clownfish</h2>
+
+                    <p class="habitat" id="modalHabitat">
+                        Sunlight Zone
+                    </p>
+
+                    <p id="modalDescription"></p>
+
+                    <h3>Interesting Facts</h3>
+
+                    <ul id="modalFacts"></ul>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <strong>INTO THE ABYSS</strong>
+        <span>Explore. Learn. Protect.</span>
+        <small>Ocean Explorer&nbsp; / &nbsp;2026</small>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="species.js"></script>
+
+</body>
+</html>

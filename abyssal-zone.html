@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abyssal Zone | Into the Abyss</title>
+  <link rel="stylesheet" href="abyssal.css">
+  <script src="abyssal.js" defer></script>
+  <link rel="stylesheet" href="nav.css">
+  <script src="nav.js" defer></script>
+</head>
+
+<body>
+  <header class="navbar site-nav">
+
+    <!-- Website logo and name -->
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="Into The Abyss Logo"
+           class="logo-img" width="44" height="44">
+      <span>INTO THE ABYSS</span>
+    </a>
+
+    <!-- Navigation links to other website pages -->
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="species.html">Species</a>
+      <a href="index.html#ocean-zones" class="active">Ocean Zone</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+
+    <!-- Search form for searching marine species -->
+    <form class="search-box" id="searchForm"
+          action="species.html" onsubmit="">
+      <input type="search" id="searchInput" name="q"
+             placeholder="Search" aria-label="Search">
+    </form>
+    <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Toggle navigation">☰</button>
+  </header>
+
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Breadcrumb showing the current ocean zone -->
+    <div class="breadcrumb">OCEAN ZONES&nbsp; / &nbsp;04 OF 04</div>
+
+    <!-- Page heading and ocean depth information -->
+    <section class="page-heading">
+      <div>
+        <h1>Abyssal Zone</h1>
+        <p class="subtitle">The pitch-black ocean floor</p>
+      </div>
+
+      <!-- Display the depth range of Abyssal Zone -->
+      <div class="depth-badge">
+        <span>DEPTH</span>
+        <strong>4,000–6,000 m</strong>
+      </div>
+    </section>
+
+
+    <!-- Introduction section  -->
+    <section class="zone-intro">
+
+      <!--  main image of Abyssal Zone -->
+      <div class="hero-image">
+        <img src="images/abyssal/abyssal-hero.jpeg"
+             alt="Underwater research vehicle exploring the abyssal zone">
+      </div>
+
+      <!-- Description and interesting facts about the zone -->
+      <div class="intro-content">
+        <h2>At the limits of the ocean.</h2>
+
+        <p>
+          Deep ocean trenches are cold, dark and under immense pressure. Food is
+          scarce, yet specialized animals survive in these extraordinary
+          habitats at the edge of human exploration.
+        </p>
+        <div class="facts">
+          <div>
+            <span>DEPTH</span>
+            <strong>4,000–6,000 m</strong>
+          </div>
+          <div>
+            <span>LIGHT</span>
+            <strong>Complete darkness</strong>
+          </div>
+          <div>
+            <span>HABITAT</span>
+            <strong>Deep-sea trenches</strong>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Section displaying marine species found in Abyssal Zone -->
+    <section class="species-section">
+
+      <!-- Section title and description -->
+      <div class="section-heading">
+        <h2>Common Species</h2>
+        <span>LIFE AT THIS DEPTH</span>
+      </div>
+
+      <!-- Grid layout for displaying species cards -->
+      <div class="species-grid" id="speciesGrid">
+
+        <!-- Tripod Fish card linking -->
+        <a class="species-card" href="species.html?q=tripod%20fish">
+          <img src="images/abyssal/tripod-fish.jpeg"
+               alt="Tripod fish in the abyssal zone">
+          <div class="card-caption">
+            <strong>Tripod Fish</strong>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <!-- Dumbo Octopus card linking -->
+        <a class="species-card" href="species.html?q=dumbo%20octopus">
+          <img src="images/abyssal/dumbo-octopus.jpeg"
+               alt="Dumbo octopus in the abyssal zone">
+          <div class="card-caption">
+            <strong>Dumbo Octopus</strong>
+            <span>↗</span>
+          </div>
+        </a>
+
+        <!-- Giant Isopod card linking  -->
+        <a class="species-card" href="species.html?q=giant%20isopod">
+          <img src="images/abyssal/giant-isopod.jpeg"
+               alt="Giant isopod in the abyssal zone">
+          <div class="card-caption">
+            <strong>Giant Isopod</strong>
+            <span>↗</span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Display message when no matching species is found -->
+      <p class="no-results" id="noResults" hidden>
+        No matching species found.
+      </p>
+    </section>
+    <!-- Navigation between the four ocean zone pages -->
+    <nav class="zone-pagination" aria-label="Ocean zone navigation">
+
+      <!-- Link to the previous ocean zone -->
+      <a href="midnight-zone.html">← Midnight Zone</a>
+
+      <!-- Page numbers for navigating between ocean zones -->
+      <div class="page-numbers">
+        <a href="sunlight-zone.html">1</a>
+        <a href="twilight-zone.html">2</a>
+        <a href="midnight-zone.html">3</a>
+        <!-- Highlight the current page -->
+        <a class="current" href="abyssal-zone.html"
+           aria-current="page">4</a>
+      </div>
+      <!-- Link to explore the marine species page -->
+      <a href="species.html">Explore species →</a>
+
+    </nav>
+  </main>
+  <!-- Footer section -->
+  <footer class="footer">
+    <strong>INTO THE ABYSS</strong>
+    <span>Explore. Learn. Protect.</span>
+    <small>Ocean Explorer&nbsp; / &nbsp;2026</small>
+  </footer>
+
+</body>
+</html>
+

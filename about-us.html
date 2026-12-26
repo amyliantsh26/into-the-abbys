@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Into the Abyss</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nav.css">
+    <script src="nav.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar site-nav">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Into The Abyss Logo" class="logo-img">
+            <span>INTO THE ABYSS</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="species.html">Species</a>
+            <a href="index.html#ocean-zones">Ocean Zone</a>
+            <a href="about-us.html" class="active">About Us</a>
+        </nav>
+        <form class="search-box" id="searchForm" action="species.html" onsubmit="">
+            <input type="search" id="searchInput" name="q" placeholder="Search" aria-label="Search">
+        </form>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <main class="page">
+
+        <!-- About Introduction -->
+        <section class="intro about-intro">
+            <p class="eyebrow">BEHIND THE EXPLORATION</p>
+            <h1>About Us</h1>
+            <p>
+                Learn about Into the Abyss, our purpose and our commitment
+                to creating awareness of the fascinating underwater world.
+            </p>
+        </section>
+
+        <!-- Who Are We -->
+        <section class="two-col about-story">
+            <div class="about-image">
+                <img src="images/about.jpeg" alt="Underwater ocean exploration">
+            </div>
+
+            <div class="about-text">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>Who Are We?</h2>
+                <p>
+                    Into the Abyss is an educational website created to
+                    introduce visitors to the fascinating world beneath
+                    the ocean surface.
+                </p>
+                <p>
+                    Our website explores different ocean zones and
+                    introduces marine species that live in these
+                    underwater environments.
+                </p>
+                <p>
+                    Through interesting information and visual content,
+                    we hope to encourage people to learn more about
+                    marine life and understand the importance of
+                    protecting our oceans.
+                </p>
+            </div>
+        </section>
+
+        <!-- Mission and Vision -->
+        <section class="mission-section" id="mission">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT DRIVES US</p>
+                <h2>Our Mission & Vision</h2>
+                <p>
+                    Our goal is to make ocean knowledge interesting,
+                    accessible and meaningful to everyone.
+                </p>
+            </div>
+
+            <div class="two-col mission-vision">
+
+                <article class="box">
+                    <span class="box-icon">◎</span>
+                    <h2>Our Mission</h2>
+                    <p>
+                        Our mission is to provide an engaging platform
+                        that introduces marine species, explains ocean
+                        environments and increases awareness about
+                        marine conservation.
+                    </p>
+                </article>
+
+                <article class="box">
+                    <span class="box-icon">✧</span>
+                    <h2>Our Vision</h2>
+                    <p>
+                        Our vision is to inspire people to appreciate
+                        the beauty of the underwater world and become
+                        more aware of the importance of protecting
+                        marine ecosystems for future generations.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Feedback Form and Contact -->
+        <section class="feedback-section">
+
+            <div class="feedback-intro">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Share Your Feedback</h2>
+
+                <p>
+                    We value your thoughts. Send us your comments
+                    and suggestions to help improve your experience.
+                </p>
+
+                <!-- Contact Email -->
+                <div class="contact-details">
+
+                    <p class="contact-email">
+                        <strong>General Enquiries:</strong><br>
+                        <a href="mailto:info@intotheabyss.com">
+                            info@intotheabyss.com
+                        </a>
+                    </p>
+
+                    <p class="contact-email">
+                        <strong>Department Enquiries:</strong><br>
+                        <a href="mailto:department@intotheabyss.com">
+                            department@intotheabyss.com
+                        </a>
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Feedback Form -->
+            <form class="feedback-form" id="feedbackForm">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Write your feedback here..." required></textarea>
+
+                <button type="submit" class="explore-btn">
+                    Submit Feedback →
+                </button>
+
+                <p id="thanks" class="thanks-message" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- External Resource -->
+        <section class="resource-section">
+            <h2>Learn More About Ocean Conservation</h2>
+
+            <p>
+                Visit the National Oceanic and Atmospheric Administration
+                to learn more about our oceans.
+            </p>
+
+            <a href="https://oceanservice.noaa.gov/"
+               target="_blank" rel="noopener noreferrer">
+                Visit NOAA Ocean Service →
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <strong>INTO THE ABYSS</strong>
+        <span>Explore. Learn. Protect.</span>
+        <small>Ocean Explorer&nbsp; / &nbsp;2026</small>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
